@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&display=swap");
+
+:root {
+  --bright-orange: hsl(31, 77%, 52%);
+  --dark-cyan: hsl(184, 100%, 22%);
+  --very-dark-cyan: hsl(179, 100%, 13%);
+  --transparent-white: hsla(0, 0%, 100%, 0.75);
+  --very-light-gray: hsl(0, 0%, 95%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+body {
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  background: var(--very-light-gray);
+}
+
+h2 {
+  font-family: "Big Shoulders Display", sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  color: var(--very-light-gray);
+}
+
+p {
+  color: var(--transparent-white);
+}
+
+/* COLORS */
+.sedans {
+  background-color: var(--bright-orange);
+}
+.suvs {
+  background-color: var(--dark-cyan);
+}
+.luxury {
+  background-color: var(--very-dark-cyan);
+}
+/* CARD CONTAINER */
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px auto;
+  max-width: 900px;
+  border-radius: 12px;
+}
+
+/* CARDS */
+.card {
+  padding: 30px;
+  width: 180px;
+  height: auto;
+}
+
+/* ROUND ONLY OUTER CARDS (DESKTOP) */
+.card:first-child {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.card:last-child {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* BUTTON */
+.btn {
+  background-color: var(--very-light-gray);
+  border: none;
+  padding: 10px 20px;
+  margin: 30px 0;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.sedans .btn {
+  color: var(--bright-orange);
+}
+.suvs .btn {
+  color: var(--dark-cyan);
+}
+.luxury .btn {
+  color: var(--very-dark-cyan);
+}
+
+/* HOVER */
+.sedans .btn:hover {
+  background-color: var(--bright-orange);
+  color: var(--very-light-gray);
+  border: 2px solid var(--very-light-gray);
+  transition: 0.3s;
+}
+.suvs .btn:hover {
+  background-color: var(--dark-cyan);
+  color: var(--very-light-gray);
+  border: 2px solid var(--very-light-gray);
+  transition: 0.3s;
+}
+.luxury .btn:hover {
+  background-color: var(--very-dark-cyan);
+  color: var(--very-light-gray);
+  border: 2px solid var(--very-light-gray);
+  transition: 0.3s;
+}
+
+@media (max-width: 692px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  .card:first-child {
+    border-radius: 12px 12px 0 0;
+  }
+
+  .card:last-child {
+    border-radius: 0 0 12px 12px;
+  }
+}
